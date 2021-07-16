@@ -6,12 +6,6 @@
 # /users/signup
 - GET
 - POST
-# /categories
-- GET
-# /categories/:id
-- GET
-# /categories/:input
-- GET
 # /users/:id
 - GET
 - POST
@@ -20,6 +14,12 @@
 - GET
 - PUT
 - DELETE
+# /categories
+- GET
+# /categories/:id
+- GET
+# /categories/:input
+- GET
 # /decks/:id/cards
 - GET
 - POST
