@@ -1,3 +1,3 @@
 - https://wireframe.cc/pro/edit/457987
 - Login info is pinned in our Slack chat, but reach out to Joe if you can't find it
-- Screenshots of the wireframes are in the main repo
+- Screenshots of the wireframes are in the main repo if you just want to look but not edit
