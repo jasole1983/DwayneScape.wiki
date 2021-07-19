@@ -14,7 +14,7 @@
 - POST
 - DELETE
  > Get single user
-# /users/decks/:id
+# /decks/users/userId
 - GET
 - PUT
 - DELETE
